@@ -1,0 +1,12 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+keyboard
+sounddevice
+vosk
+pyttsx3
+wikipedia
+AppOpener
+screen-brightness-control
+pypiwin32
